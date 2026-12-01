@@ -120,7 +120,7 @@ func getPrinter(locale string) (*message.Printer, bool) {
 // noPassthroughPrefixes are key namespaces that are not English text, so an en
 // lookup that finds no entry for one reports ok=false rather than passing the
 // key through.
-var noPassthroughPrefixes = []string{"MEMO:", "MONTH:", "MONTH_AFTER_DAY:", "MONTH_SHORT:", "WEEKDAY:"}
+var noPassthroughPrefixes = []string{"MEMO:", "TITLE:", "MONTH:", "MONTH_AFTER_DAY:", "MONTH_SHORT:", "WEEKDAY:"}
 
 func isPassthroughKey(key string) bool {
 	for _, prefix := range noPassthroughPrefixes {
