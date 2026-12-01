@@ -2,11 +2,11 @@
 //
 // Source of truth is these npm packages:
 //   @hebcal/hdate@0.23.1 (.po files)
-//   @hebcal/core@6.16.0 (.po files)
-//   @hebcal/locales@6.7.0 (.po files)
-//   @hebcal/leyning@10.1.0 (.po files)
-//   @hebcal/rest-api@7.3.3 (.po files)
-//   @hebcal/learning@6.13.1 (.po files)
+//   @hebcal/core@6.17.0 (.po files)
+//   @hebcal/locales@7.0.0 (.po files)
+//   @hebcal/leyning@10.1.1 (.po files)
+//   @hebcal/rest-api@7.3.4 (.po files)
+//   @hebcal/learning@6.13.2 (.po files)
 //   dayjs@1.11.23 (month and weekday names)
 //
 // Regenerate with: npm run generate
